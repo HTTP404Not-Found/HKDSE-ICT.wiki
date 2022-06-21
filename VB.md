@@ -68,12 +68,12 @@ End Function
 | And|False |True |False |
 |Or |False  |True|True||
 ```vbnet
->/ 除法 (3 / 5 = 0.6, 3 / 6 = 0.5 , 35 / 3 = 11.666)  
->\ 整數除法（取商）(35 \ 3 = 11 ,  
->Mod 模數（取餘數）(35 Mod 3 = 2 ,  
+/ 除法 (3 / 5 = 0.6, 3 / 6 = 0.5 , 35 / 3 = 11.666)  
+\ 整數除法（取商）(35 \ 3 = 11 ,  
+Mod 模數（取餘數）(35 Mod 3 = 2 ,  
 
->= 等於 (1=2 = False, 1=1 = True)  
-><> 不等於 (1<>2 = True, 1<>1 =False)  
+= 等於 (1=2 = False, 1=1 = True)  
+<> 不等於 (1<>2 = True, 1<>1 =False)  
 
 >	大於（A>B = False , 2 > 1 True)
 <	小於（A<B = True , 2 < 1 False)
