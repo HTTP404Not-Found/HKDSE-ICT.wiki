@@ -10,7 +10,8 @@
 文字檔格式：TXT RTF DOCX  
 
 圖像->可以透過數碼相機、掃描器等方法輸入電腦，圖像可以被轉換成色點（亦可以稱為像素）排列而成的方格。每一個色點由一個一組二進制碼表示。
-https://github.com/HTTP404Not-Found/ICT-for-DSE/wiki/A1-to-A10#a4%E5%A4%9A%E5%AA%92%E9%AB%94%E5%85%83%E7%B4%A0%E5%8F%8A%E6%95%B8%E7%A2%BC%E5%8C%96
+[詳盡講解](https://github.com/HTTP404Not-Found/ICT-for-DSE/wiki/A1-to-A10#a4%E5%A4%9A%E5%AA%92%E9%AB%94%E5%85%83%E7%B4%A0%E5%8F%8A%E6%95%B8%E7%A2%BC%E5%8C%96)
+
 
 
 # A4(多媒體元素及數碼化）
