@@ -40,11 +40,12 @@
 
 
 圖像種類->點陣圖 向量圖
-| Left-Aligned  | Center Aligned  |
-| :------------ |:---------------:|
+|特點| 點陣圖 | 向量圖｜
+| :------------ |:---------------:|:---------------:|
 | col 3 is      | some wordy text |
 | col 2 is      | centered        | 
 | zebra stripes | are neat        |
+
 點陣圖->由一個一個像素組成
 
 
