@@ -37,7 +37,7 @@
 資訊系統目的—>將現行的人手操作的過程 **自動化、改善言行系統及更正系統問題**  
 
 
-額外知識：![香港增補字符集](https://www.ccli.gov.hk/tc/hkscs/what_is_hkscs.html)
+額外知識：[香港增補字符集](https://www.ccli.gov.hk/tc/hkscs/what_is_hkscs.html)
 
 
 # A4(多媒體元素及數碼化）
