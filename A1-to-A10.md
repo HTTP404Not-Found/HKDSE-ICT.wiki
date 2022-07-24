@@ -72,4 +72,6 @@
 
 
 # A8 (數據庫）
-[數據庫SQL.pdf](https://github.com/HTTP404Not-Found/ICT-for-DSE/files/9159255/SQL.pdf)
+![SQL_頁面_1](https://user-images.githubusercontent.com/46433848/180639052-f7c9a6ed-471c-4ce3-990b-dfa340239e06.png)
+![SQL_頁面_2](https://user-images.githubusercontent.com/46433848/180639055-82c591fb-b4f3-49b9-b525-25f493b413e7.png)
+
