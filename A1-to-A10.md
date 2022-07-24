@@ -75,3 +75,8 @@
 ![SQL_頁面_1](https://user-images.githubusercontent.com/46433848/180639052-f7c9a6ed-471c-4ce3-990b-dfa340239e06.png)
 ![SQL_頁面_2](https://user-images.githubusercontent.com/46433848/180639055-82c591fb-b4f3-49b9-b525-25f493b413e7.png)
 
+![Excel Function_頁面_2](https://user-images.githubusercontent.com/46433848/180639746-ce2b75f5-a1dc-408b-af63-fbd8c0e38c6b.jpg)
+![Excel Function_頁面_3](https://user-images.githubusercontent.com/46433848/180639747-9cc7f029-52d4-4b4b-957f-f962235e385e.jpg)
+![Excel Function_頁面_4](https://user-images.githubusercontent.com/46433848/180639748-2a5e1011-8242-4c43-85ed-50f7652d1374.jpg)
+![Excel Function_頁面_1](https://user-images.githubusercontent.com/46433848/180639745-b6680070-5a8b-4aac-b4de-879491976eed.jpg)
+
