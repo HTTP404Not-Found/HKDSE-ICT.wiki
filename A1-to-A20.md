@@ -32,7 +32,7 @@
 |視訊|(連串視像+音頻)連串動態場景的圖像|AVI WMV MP4|  
 
 
-|美國國家標準碼(ASCII)|國標碼|大五碼|[統一碼](https://home.unicode.org/)|
+|[美國國家標準碼(ASCII)](https://zh.wikipedia.org/zh-hk/ASCII)|國標碼|大五碼|[統一碼](https://home.unicode.org/)|
 |---|---|---|---|
 |常用於數字、英文字母及符號，包括空白字元|用於簡體字|用於繁體字|收錄了地球上的字，包括表情包 |
 
