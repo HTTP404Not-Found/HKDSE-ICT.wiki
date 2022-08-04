@@ -99,7 +99,6 @@
 |元素| 像素|象形、字條或文字|
 |解像度|像素越大，||
 |色深| | |
-|應用| | |
 |檔案大小| | |  
 
 # A8 (數據庫)
@@ -107,7 +106,8 @@
 ![數據庫SQL-2](https://user-images.githubusercontent.com/46433848/182757844-3188b2b7-0180-4b29-8f2a-fd84c2ecbeea.png)
 
 # A9 (Excel)
-![Excel Function_頁面_1](https://user-images.githubusercontent.com/46433848/180639745-b6680070-5a8b-4aac-b4de-879491976eed.jpg)
-![Excel Function_頁面_2](https://user-images.githubusercontent.com/46433848/180639746-ce2b75f5-a1dc-408b-af63-fbd8c0e38c6b.jpg)
-![Excel Function_頁面_3](https://user-images.githubusercontent.com/46433848/180639747-9cc7f029-52d4-4b4b-957f-f962235e385e.jpg)
-![Excel Function_頁面_4](https://user-images.githubusercontent.com/46433848/180639748-2a5e1011-8242-4c43-85ed-50f7652d1374.jpg)
+![Excel Function-1](https://user-images.githubusercontent.com/46433848/182842918-a7468c2d-425f-4cfa-b873-dbdf9bac910f.png)
+![Excel Function-2](https://user-images.githubusercontent.com/46433848/182842922-84f22c5e-d541-408f-9f9f-a49c7485e720.png)
+![Excel Function-3](https://user-images.githubusercontent.com/46433848/182842925-be064de1-f9d8-42a2-9f0b-0dd45349623d.png)
+![Excel Function-4](https://user-images.githubusercontent.com/46433848/182842926-4b9c74ba-0334-4036-868c-829f3248482b.png)
+
