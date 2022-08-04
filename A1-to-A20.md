@@ -98,8 +98,9 @@
 
 
 # A8 (數據庫)
-![SQL_頁面_1](https://user-images.githubusercontent.com/46433848/180639052-f7c9a6ed-471c-4ce3-990b-dfa340239e06.png)
-![SQL_頁面_2](https://user-images.githubusercontent.com/46433848/180639055-82c591fb-b4f3-49b9-b525-25f493b413e7.png)
+![數據庫SQL-1](https://user-images.githubusercontent.com/46433848/182757836-84f4f7b2-fedc-480c-812b-f0fbb90051f3.png)
+![數據庫SQL-2](https://user-images.githubusercontent.com/46433848/182757844-3188b2b7-0180-4b29-8f2a-fd84c2ecbeea.png)
+
 # A9 (Excel)
 ![Excel Function_頁面_1](https://user-images.githubusercontent.com/46433848/180639745-b6680070-5a8b-4aac-b4de-879491976eed.jpg)
 ![Excel Function_頁面_2](https://user-images.githubusercontent.com/46433848/180639746-ce2b75f5-a1dc-408b-af63-fbd8c0e38c6b.jpg)
