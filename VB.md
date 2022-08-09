@@ -9,6 +9,12 @@
 ## 一維陣列
 
 ## 二維陣列
+```vbnet
+Dim matrix(2, 1) As Integer
+matrix = {{9, 8, 7}, {6, 5, 4}}
+```
+![1_i2kozFO0ITglNCEHROWkzA](https://user-images.githubusercontent.com/46433848/183714514-5c43faa6-246c-46ee-b40c-4eaf3e7ac621.png)
+
 ### 平行陣列
 
 
