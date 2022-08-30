@@ -27,7 +27,7 @@ Topic E: 資訊及通訊科技 對社會的影響
 |未經處理的內容|經過處理的數據|
 |必須經過一系列的處理程序才能成為資訊|具有意義有助決策|
 
-數據庫—>有系統地儲存在電腦上的紀錄或數據，讓用戶可以透過查詢語言[SQL](https://github.com/HTTP404Not-Found/ICT-for-DSE/wiki/A1-to-A20#a8-%E6%95%B8%E6%93%9A%E5%BA%AB)提取資料  
+數據庫—>有系統地儲存在電腦上的紀錄或數據，讓用戶可以透過查詢語言[SQL](https://github.com/HTTP404Not-Found/HKDSE-ICT/wiki/A1-to-A20#a8-%E6%95%B8%E6%93%9A%E5%BA%AB)提取資料  
 
 ### 1.4數據類型
 
