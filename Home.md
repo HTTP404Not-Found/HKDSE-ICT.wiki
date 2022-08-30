@@ -1,5 +1,5 @@
 [Pastpaper](https://dse.life/ppindex/ict/#dsechi)  
-[MC ](http://www.ablmcc.edu.hk/~scy/quiz/ict-mc/ict-mc.htm)
+[MC ](http://www.ablmcc.edu.hk/~scy/quiz/ict-mc/ict-mc.htm)  
 [Topic A: 資訊處理 ](https://github.com/HTTP404Not-Found/HKDSE-ICT/wiki/A1-to-A20#a1%E8%B3%87%E8%A8%8A%E8%99%95%E7%90%86%E7%B0%A1%E4%BB%8B)  
 Topic B: 電腦系統基礎  
 Topic C: 互聯網及其應用   
