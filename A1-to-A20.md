@@ -148,7 +148,7 @@
 |數據分析效率|低|高|
 # A6 (文書處理)
 # A7 (Excel) 
-![Excel Function-1](https://user-images.githubusercontent.com/46433848/182842918-a7468c2d-425f-4cfa-b873-dbdf9bac910f.png)
+![Excel Function-1](https://user-images.githubusercontent.com/46433848/187524867-cd7daa19-d0dc-4418-8546-e26d3d352362.png)
 ![Excel Function-2](https://user-images.githubusercontent.com/46433848/182842922-84f22c5e-d541-408f-9f9f-a49c7485e720.png)
 ![Excel Function-3](https://user-images.githubusercontent.com/46433848/187524435-3df581d3-40f6-4997-b377-24df2cd2beb8.png)
 ![Excel Function-4](https://user-images.githubusercontent.com/46433848/187524634-c8d1e431-989a-4923-871d-0de5c438902e.png)
