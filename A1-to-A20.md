@@ -135,6 +135,10 @@ Topic E: 資訊及通訊科技 對社會的影響
 |解像度|像素越大，||
 |色深| | |
 |檔案大小| | |  
+###檔案大小
+視頻(bit)= 解析度 x 色深 x fps x 秒
+圖像(bit)= 像素(解像度) x 色深
+音頻(bit)= 取樣頻率 x 取樣大小 x 聲道數目 x 時間
 
 # A8 (數據庫)
 ![數據庫SQL-1](https://user-images.githubusercontent.com/46433848/182757836-84f4f7b2-fedc-480c-812b-f0fbb90051f3.png)
