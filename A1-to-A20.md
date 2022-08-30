@@ -1,5 +1,5 @@
 
-# A1(資訊處理簡介)
+# A1 (資訊處理簡介)
 
 ### 1.1基本概念
 電腦工作基本流程打處理的**周期**：輸入->處理->輸出 
@@ -81,7 +81,7 @@
 數碼鴻溝/數位隔閡—>  
 
 
-# A2(數據組織及數據控制) 
+# A2 (數據組織及數據控制) 
 ### 2.1數據輸入和錯誤來源
 |錯誤|錯誤來源|例子|
 |:------------:|:---------------:|:---------------:|
@@ -110,7 +110,7 @@
 數據庫由一組相關的資料表所組成。
 ### 2.4
 
-# A4(多媒體元素及數碼化)
+# A4 (多媒體元素及數碼化)
 
 圖像種類->點陣圖 向量圖  
 點陣圖->由固定數量的**方形像素組成**。因此，如果影像縮放產生的空間超過像素所能填補的範圍，點陣檔案就會**失真**。  
@@ -146,14 +146,16 @@
 |複製|數據會在複製的過程中遺失。| 能夠完整地複製，並準確選连地傳送資料。|
 |存取數據的模式|大部分為顺序存取|視乎所使用的存貯媒體，多益使用直接存取。 |
 |數據分析效率|低|高|
+# A6 (文書處理)
+# A7 (Excel) 
+![Excel Function-1](https://user-images.githubusercontent.com/46433848/182842918-a7468c2d-425f-4cfa-b873-dbdf9bac910f.png)
+![Excel Function-2](https://user-images.githubusercontent.com/46433848/182842922-84f22c5e-d541-408f-9f9f-a49c7485e720.png)
+![Excel Function-3](https://user-images.githubusercontent.com/46433848/182842925-be064de1-f9d8-42a2-9f0b-0dd45349623d.png)
+![Excel Function-4](https://user-images.githubusercontent.com/46433848/182842926-4b9c74ba-0334-4036-868c-829f3248482b.png)
 
 # A8 (數據庫)
 ![數據庫SQL-1](https://user-images.githubusercontent.com/46433848/182757836-84f4f7b2-fedc-480c-812b-f0fbb90051f3.png)
 ![數據庫SQL-2](https://user-images.githubusercontent.com/46433848/182757844-3188b2b7-0180-4b29-8f2a-fd84c2ecbeea.png)
 
-# A9 (Excel)
-![Excel Function-1](https://user-images.githubusercontent.com/46433848/182842918-a7468c2d-425f-4cfa-b873-dbdf9bac910f.png)
-![Excel Function-2](https://user-images.githubusercontent.com/46433848/182842922-84f22c5e-d541-408f-9f9f-a49c7485e720.png)
-![Excel Function-3](https://user-images.githubusercontent.com/46433848/182842925-be064de1-f9d8-42a2-9f0b-0dd45349623d.png)
-![Excel Function-4](https://user-images.githubusercontent.com/46433848/182842926-4b9c74ba-0334-4036-868c-829f3248482b.png)
+
 
