@@ -150,7 +150,7 @@
 # A7 (Excel) 
 ![Excel Function-1](https://user-images.githubusercontent.com/46433848/182842918-a7468c2d-425f-4cfa-b873-dbdf9bac910f.png)
 ![Excel Function-2](https://user-images.githubusercontent.com/46433848/182842922-84f22c5e-d541-408f-9f9f-a49c7485e720.png)
-![Excel Function-3](https://user-images.githubusercontent.com/46433848/182842925-be064de1-f9d8-42a2-9f0b-0dd45349623d.png)
+![Excel Function-3](https://user-images.githubusercontent.com/46433848/187524435-3df581d3-40f6-4997-b377-24df2cd2beb8.png)
 ![Excel Function-4](https://user-images.githubusercontent.com/46433848/182842926-4b9c74ba-0334-4036-868c-829f3248482b.png)
 
 # A8 (數據庫)
