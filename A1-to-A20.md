@@ -34,7 +34,7 @@
 |音頻|以數碼形式記錄的音樂、聲音及其他音頻信號。 |WAV AAC MP3|  
 |視訊|(連串視像+音頻)連串動態場景的圖像|AVI WMV MP4|  
 
-|[美國國家標準碼(ASCII)](https://zh.wikipedia.org/zh-hk/ASCII)|國標碼|大五碼|[統一碼](https://home.unicode.org/)|
+|[美國國家標準碼<br>(ASCII)](https://zh.wikipedia.org/zh-hk/ASCII)|國標碼<br>(GB)|大五碼<br>(Big5)|[統一碼<br>(unicode)](https://home.unicode.org/)|
 |:---:|:--:|:---:|:---:|
 |常用於數字、英文字母及符號，<br>包括空白字元|用於簡體字|用於繁體字|收錄了地球上的字，包括表情包 | 
 
