@@ -13,7 +13,7 @@
 Dim matrix(2, 1) As Integer
 matrix = {{9, 8, 7}, {6, 5, 4}}
 ```
-![F90361C7-C551-4BEC-B82A-C10B2D234A6E](https://user-images.githubusercontent.com/46433848/195174300-11d3a921-389e-47ca-9b28-2e9698dc4e9c.jpeg)
+![F90361C7-C551-4BEC-B82A-C10B2D234A6E](https://user-images.githubusercontent.com/46433848/195174453-c424c33e-93eb-44e3-938d-43703e0a2c07.jpeg)
 
 ```vbnet
 For x = 0 To 1
