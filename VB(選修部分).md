@@ -386,7 +386,8 @@ End Module
 > 在已排序序列中**從後向前**掃描，找到相應位置並插入。
 > 在從後向前掃描過程中，需要反覆把已排序元素逐步向後挪位，為最新元素提供插入空間。
 
-![请添加图片描述](https://img-blog.csdnimg.cn/f2e0cf70663c46d2a376b48bed27c75f.gif)
+![f2e0cf70663c46d2a376b48bed27c75f](https://user-images.githubusercontent.com/46433848/195176237-1092e17f-2d94-46c8-8801-cb92d3193d81.gif)
+
 # 8.數據結構
 ## 堆疊(stack)
 
@@ -395,11 +396,13 @@ End Module
 > 先入後出，後入先出（*LIFO*, Last In First Out） 的原理運作. 
 除頭尾節點之外，每個元素有一個前驅，一個後繼。  
 
-![请添加图片描述](https://img-blog.csdnimg.cn/56bb9e6c050f4786b02d22caa84c725a.png)
+![56bb9e6c050f4786b02d22caa84c725a](https://user-images.githubusercontent.com/46433848/195176164-668f2e56-8ffa-4e05-8dd9-13a7916b7f1e.png)
+
 ## 隊列(queue）
 
 > 先入先出，後入後出（*FIFO*, first in first out） 的原理運作
 > 同現實中的排隊一樣
 
-![请添加图片描述](https://img-blog.csdnimg.cn/cb6225f2d9664173a3067fba36eb471f.png)
+![cb6225f2d9664173a3067fba36eb471f](https://user-images.githubusercontent.com/46433848/195176098-a474e07d-0a91-4063-9b56-263d36584f30.png)
+
 ## 鏈表（鏈結串列）
