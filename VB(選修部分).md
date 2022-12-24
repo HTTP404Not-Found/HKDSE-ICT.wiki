@@ -174,7 +174,7 @@ End Module
 > **好處**:如果中間元素正好是要搜尋的元素，則搜尋過程結束。每一次比較都使搜尋範圍縮小一半。   
 > **壞處**:陣列必須事先被排序。  
 > 
-![请添加图片描述](https://img-blog.csdnimg.cn/64ae68fce1bb44339f1f1690e61bde3c.png)
+![427944A8-112C-492B-8380-E0ADE613779F](https://user-images.githubusercontent.com/46433848/209426247-c93873be-3f83-4536-a252-50a93139e0e7.jpeg)  
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/ac8e272810bd41908fbe2378eb5db4ca.jpeg#pic_center)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/4feb823d53a74ef69850cdfd7f902dd3.jpeg#pic_center)
 ```vbnet
