@@ -7,7 +7,10 @@
 
 # 2.陣列(Array)
 ## 一維陣列
-
+```vbnet
+Dim matrix(2) As Integer
+matrix =  {6, 5, 4}
+```
 ## 二維陣列
 ```vbnet
 Dim matrix(2, 1) As Integer
@@ -25,7 +28,7 @@ For x = 0 To 1
 Next
 ```
 ### 平行陣列
-
+兩個一維陣列，他們的下標的值都是有相關性
 
 # 3.語法
 ```vbnet
