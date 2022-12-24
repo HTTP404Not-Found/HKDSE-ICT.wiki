@@ -28,7 +28,7 @@ For x = 0 To 1
 Next
 ```
 ### 平行陣列
-兩個一維陣列，他們的下標的值都是有相關性
+多個一維陣列，他們的下標的值都是有相關性
 ![4F08B7AB-E4CB-49CA-9B51-E4DB74AE81A6](https://user-images.githubusercontent.com/46433848/209425781-031e626a-a618-4fe4-ad19-071e48e8e900.jpeg)
 ![33976B82-0566-4BF4-8431-EB60B207DA4A](https://user-images.githubusercontent.com/46433848/209425784-9db5ac9a-3b6a-42df-9018-62644844eaa7.jpeg)
 # 3.語法
