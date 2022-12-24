@@ -168,6 +168,7 @@ End Module
 > 從頭找到尾   
 > **好處**：適用性最廣  
 > **壞處**：速度最慢  
+![30E91C78-AD2A-4927-AD89-B9E21BE732A0](https://user-images.githubusercontent.com/46433848/209426332-2e47c95d-efdb-44dd-9f63-5235baecc8eb.jpeg)
 
 ## 對分檢索(二分搜尋演算法)
 
