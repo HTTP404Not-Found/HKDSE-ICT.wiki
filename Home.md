@@ -4,6 +4,6 @@
 Topic B: 電腦系統基礎  
 Topic C: 互聯網及其應用   
 Topic D: 基本程式編寫概念  
-Topic E: 資訊及通訊科技 對社會的影響  
+Topic E: 資訊及通訊科技對社會的影響  
 ![2016-ICT-ref-C-1](https://user-images.githubusercontent.com/46433848/182757542-579f8ae2-f234-4576-98e3-79807eeed517.png)
 ![2016-ICT-ref-C-2](https://user-images.githubusercontent.com/46433848/182757546-b157a8c0-c6a7-431a-87ae-1c26585f3435.png)
