@@ -1,3 +1,6 @@
+
+[Module D Notes.pdf](https://github.com/HTTP404Not-Found/HKDSE-ICT/files/10849201/Module.D.Notes.pdf)
+
 # 1.類型 
 >String 字串 ("ABC", "abc")  
 >Char 字符 ("A", "a")  
