@@ -1,3 +1,4 @@
+https://www.notion.so/ICT-eb36a1738cff4742b45abfd451356a4b?pvs=4
 [Pastpaper](https://dse.life/ppindex/ict/#dsechi)  
 [MC ](http://www.ablmcc.edu.hk/~scy/quiz/ict-mc/ict-mc.htm)  
 [Topic A: 資訊處理 ](https://github.com/HTTP404Not-Found/HKDSE-ICT/wiki/Topic-A:-%E8%B3%87%E8%A8%8A%E8%99%95%E7%90%86(A1-to-A10))  
